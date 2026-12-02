@@ -1,7 +1,7 @@
 # zig-bcn
 
 Ported from stb_dxt 1.12 (`2c980bb`), bc7e from basis_universal v2_50
-(`9bebe16`) and texcomp from TinyEXR (`644148d`) · Zig 0.17.0 · [status](STATUS.md)
+(`9bebe16`) and texcomp from TinyEXR (`644148d`) · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -39,10 +39,10 @@ under [References](#references).
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-bcn#v0.3.0
+zig fetch --save git+https://github.com/farhollowgames/zig-bcn#v0.3.4
 ```
 
-`v0.3.0` is the latest release. The package needs Zig 0.17.0.
+`v0.3.4` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
